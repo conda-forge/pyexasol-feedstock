@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyexasol
-  version: "4.1.0"
+  version: "4.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e0d4c0b0f30f161f93d38cefd3fff569e062add76f949a064c081addbcabe21e
+  sha256: 92a71cfa779cd1b65f210bd2016c43b7d12166aa7db2fcaeef7fbffe54deedce
 
 build:
   number: 0
